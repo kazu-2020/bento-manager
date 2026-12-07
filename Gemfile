@@ -1,7 +1,7 @@
 source "https://rubygems.org"
 
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
-gem "rails", "~> 8.1.3"
+gem "rails", "~> 8.1.4"
 # Use sqlite3 as the database for Active Record
 gem "sqlite3", ">= 2.1"
 # Use the Puma web server [https://github.com/puma/puma]
@@ -11,7 +11,7 @@ gem "turbo-rails"
 # No stimulus-rails gem: Stimulus is served from npm (@hotwired/stimulus) via Vite
 
 # Rails internationalization (I18n) locale data
-gem "rails-i18n", "~> 8.0"
+gem "rails-i18n", "~> 8.1"
 
 # Rodauth for authentication [https://github.com/janko/rodauth-rails]
 gem "rodauth-rails"
@@ -20,7 +20,7 @@ gem "sequel-activerecord_connection", "~> 2.0", require: false
 # Used by Rodauth for password hashing
 gem "bcrypt", "~> 3.1", require: false
 # Used by Rodauth for rendering built-in view and email templates
-gem "tilt", "~> 2.9", require: false
+gem "tilt", "~> 2.10", require: false
 
 
 # Windows does not include zoneinfo files, so bundle the tzinfo-data gem
@@ -46,7 +46,7 @@ gem "vite_rails" # https://github.com/ElMassimo/vite_ruby
 gem "view_component"
 
 # Charting view helpers; the JS side is served from npm (chartkick / chart.js)
-gem "chartkick", "~> 5.2"
+gem "chartkick", "~> 5.3"
 
 # monitoring
 gem "sentry-ruby"
